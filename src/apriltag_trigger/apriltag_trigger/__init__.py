@@ -1,0 +1,3 @@
+"""
+apriltag_trigger package.
+"""
